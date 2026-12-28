@@ -1,6 +1,7 @@
 # SKEMA AI model guide
 
-Interactive guide that helps SKEMA Business School students, faculty and staff choose the smallest AI model that does a task. React (JSX), pure CSS, Vite. Version 1 reads a single JSON file.
+Interactive guide that helps SKEMA Business School students, faculty and staff choose the smallest AI model that does a task. React (JSX), pure CSS, Vite. 
+In this version 1 we only read a single JSON file. Version 2 may use postgres on Azure (to check with Cheikh)
 
 ## Run
 

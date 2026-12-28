@@ -20,7 +20,7 @@ export function Header({ views, current }) {
           <img src="./logo-mark.png" alt="" />
           <div>
             <b>SKEMA</b>
-            <span>AI MODEL GUIDE</span>
+            <span>CLAVIS - AI MODEL GUIDE</span>
           </div>
         </a>
         <nav className="nav" aria-label="Sections">
